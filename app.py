@@ -43,7 +43,7 @@ if os.path.exists(dist_html_path):
         html_content = f.read()
     
     # Render React Application inside Streamlit
-    components.html(html_content, height=900, scrolling=False)
+    components.html(html_content, height=1000, scrolling=True)
 else:
     st.error("React build file not found. Please run 'npm run build' to bundle the application.")
     st.info("If you are deploying on Streamlit Cloud, ensure that the 'dist/' directory is checked in and pushed to your GitHub repository.")
